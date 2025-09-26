@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Este archivo se usa en el proceso de publicación y empaquetado del proyecto web. Para personalizar el comportamiento de este proceso,
+edite el archivo MSBuild. Visite https://go.microsoft.com/fwlink/?LinkID=208121 para obtener más información. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <History>False|2025-09-26T03:19:08.7630239Z||;False|2025-09-25T22:17:46.4296156-05:00||;False|2025-09-25T22:16:49.3117179-05:00||;True|2025-09-25T01:18:51.4780468-05:00||;True|2025-09-25T01:02:09.3929463-05:00||;False|2025-09-25T00:58:27.5845876-05:00||;False|2025-09-25T00:55:31.7724732-05:00||;False|2025-09-25T00:46:59.5037899-05:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="DefaultConnection">
+      <Value>Server=tcp:logicalserverjm.database.windows.net,1433%3bInitial Catalog=Ordenes_ComprasEntity_Produc_db%3bPersist Security Info=False%3bUser ID=rootsa%3bPassword=123456789Azure%3bMultipleActiveResultSets=False%3bEncrypt=True%3bTrustServerCertificate=False%3bConnection Timeout=30%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>
